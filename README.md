@@ -1,61 +1,109 @@
 <div align="center">
 
-# MR. DO. VERSAWORKS
+<img src="assets/versaworks-mark.jpg" alt="MR. DO. VERSAWORKS monogram" width="112">
 
-**Full Stack Software & AI Systems**
+<img src="assets/versaworks-portrait.jpg" alt="MR. DO. VERSAWORKS — Build • Automate • Innovate" width="100%">
 
-Building useful software, applied AI systems, and practical automation.
+### SOFTWARE · AUTOMATION · APPLIED AI
 
-[Portfolio](https://devpulse-zeta-six.vercel.app) · [LinkedIn](https://linkedin.com/in/mrdoversaworks) · [GitHub](https://github.com/MrDoVersaworks)
+# Imagine life with your time back.
+
+**Dependable software and automation systems that keep work moving — without keeping people tied to it.**
+
+[Explore the studio](https://devpulse-zeta-six.vercel.app) · [Connect on LinkedIn](https://linkedin.com/in/mrdoversaworks) · [Explore the GitHub work](https://github.com/MrDoVersaworks)
 
 </div>
 
 ---
 
-I’m Oyewole Favour, a software systems engineer and independent builder working across full-stack development, backend systems, applied AI, and workflow automation.
+## What MR. DO. VERSAWORKS does
 
-My approach is functionality-first: understand the problem, research the options, design the system, build it, test and verify the important paths, then deploy and improve it. AI tools support that workflow as research and engineering partners; implementation decisions and results are checked against the actual code and behaviour.
+We build, advise on, and teach the systems that help people and organisations move beyond repetitive work, disconnected tools, and operational friction.
 
-I work across the product lifecycle—from interfaces and APIs to databases, integrations, deployment, and operational improvements.
+The goal is not to add technology for its own sake. It is to create dependable systems that return time, improve consistency, and give people more room to focus on the work and life that matter.
 
-## Selected projects
+### Three ways to build a better operation
 
-Projects below link to public repositories. They are actively maintained and iterated as their capabilities and quality evolve.
-
-| Project | What it explores |
+| Pathway | What it means |
 |---|---|
-| [NexusDoc](https://github.com/MrDoVersaworks/nexusdoc) | AI document intelligence: document ingestion, text extraction, chunking, embeddings, and user-scoped semantic search over document content. |
-| [FlowSync](https://github.com/MrDoVersaworks/flowsync) | Collaborative Kanban and workflow management with workspace roles, task discussions, real-time updates, and AI-assisted task breakdown. |
-| [AgentForge](https://github.com/MrDoVersaworks/agentforge) | A configurable AI-agent platform with agent management, knowledge ingestion, embeddings, retrieval-augmented conversations, and streamed responses. |
-| [VaultLedger](https://github.com/MrDoVersaworks/vaultledger) | A financial operations application focused on client records, invoicing, expense tracking, and AI-assisted expense categorisation. |
-| [Decodex Showcase](https://github.com/MrDoVersaworks/Decodex-Showcase) | A parser-based code interpretation product: Tree-sitter syntax analysis, a unified semantic representation, natural-language explanations, and code-generation pathways. |
+| **01 — Structured workspaces** | Organised digital workspaces, folders, documents, structured data, and event-triggered workflows — bringing information and routine work into a system people can actually use. |
+| **02 — Connected automation** | End-to-end workflows that connect apps, APIs, data, AI agents, and human approvals, so work can move across tools with less manual coordination. |
+| **03 — Custom software** | Purpose-built websites, applications, dashboards, internal tools, and platforms when off-the-shelf products or automation tools are not enough. |
 
-## Areas of work
+### Build · Advise · Teach
 
-- **Custom software:** Full-stack applications, backend services, APIs, database-backed systems, and integrations.
-- **Applied AI:** AI-powered product features, knowledge retrieval, agent workflows, and model/API integration.
-- **Workflow automation:** Connecting tools, APIs, data, and human approval steps into dependable processes.
-- **Consulting and training:** Automation strategy, workflow assessment, technical mentorship, and practical training.
+- **Build:** Software, integrations, AI-enabled applications, and automation systems designed around real workflows.
+- **Advise:** Workflow assessment, automation strategy, architecture, tool selection, build-versus-buy decisions, and reliability reviews.
+- **Teach:** Practical mentorship, guided projects, workshops, technical reviews, and team enablement.
 
-## Engineering toolkit
+A business can engage the studio to build a solution, get expert guidance on what to build, or develop the skills to build and manage systems independently.
 
-**Languages:** TypeScript, JavaScript, Python, SQL  
-**Frontend:** React, Next.js  
-**Backend:** Node.js, Express, Fastify  
-**Data:** PostgreSQL, Neon, Drizzle ORM, pgvector  
-**Applied AI:** Gemini API, embeddings, semantic search, RAG, AI agents  
-**Engineering:** REST APIs, authentication, role-based access, encryption, testing, Git, CI/CD, and Vercel
+## Applied AI and engineering
 
-I choose tools to fit the problem rather than forcing every project into the same stack.
+AI is part of the engineering workflow — not a substitute for engineering discipline.
 
-## Connect
+The studio uses AI-assisted research, architecture exploration, implementation support, testing, and operational analysis. Outputs are checked against source material, actual code, and observable behaviour.
 
-- **Portfolio:** https://devpulse-zeta-six.vercel.app
-- **LinkedIn:** https://linkedin.com/in/mrdoversaworks
-- **GitHub:** https://github.com/MrDoVersaworks
+**The workflow:** Research → Design → Build → Test & Verify → Deploy → Monitor & Improve.
+
+Areas of practice include:
+
+- AI-assisted software engineering and API integration
+- AI agents and tool-connected workflows
+- Retrieval-augmented generation (RAG), embeddings, and semantic search
+- Full-stack applications and backend systems
+- Workflow orchestration, data movement, and system integration
+- Authentication, access control, encryption, and testing
+
+## Selected engineering work
+
+The public repositories below show different parts of the studio's engineering practice. Projects evolve through ongoing implementation, validation, and improvement.
+
+| Project | Focus |
+|---|---|
+| [NexusDoc](https://github.com/MrDoVersaworks/nexusdoc) | Document intelligence, ingestion, embeddings, and user-scoped semantic search. |
+| [FlowSync](https://github.com/MrDoVersaworks/flowsync) | Collaborative Kanban, workspace permissions, real-time updates, and AI-assisted task breakdown. |
+| [AgentForge](https://github.com/MrDoVersaworks/agentforge) | Configurable AI agents, knowledge ingestion, retrieval-augmented conversations, and streamed responses. |
+| [VaultLedger](https://github.com/MrDoVersaworks/vaultledger) | Client records, invoicing, expense tracking, and AI-assisted expense categorisation. |
+| [Decodex](https://github.com/MrDoVersaworks/Decodex-Showcase) | Parser-based code interpretation using Tree-sitter, a unified semantic representation, natural-language explanations, and code-generation pathways. |
+
+## Engineering activity
 
 <div align="center">
 
-*Build with purpose. Verify the details. Improve continuously.*
+<img src="https://github-readme-stats.vercel.app/api?username=MrDoVersaworks&show_icons=true&hide_border=true&rank_icon=github&bg_color=070A09&title_color=F4F7F6&text_color=9CA3AF&icon_color=10B981" height="165" alt="GitHub activity statistics">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrDoVersaworks&layout=compact&hide_border=true&langs_count=8&bg_color=070A09&title_color=F4F7F6&text_color=9CA3AF" height="165" alt="Most-used programming languages">
+
+</div>
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/MrDoVersaworks/MrDoVersaworks/output/github-contribution-grid-snake.svg" alt="GitHub contribution activity graph" width="100%">
+
+</div>
+
+## Technology landscape
+
+**Languages** · TypeScript · JavaScript · Python · SQL  
+**Frontend** · React · Next.js  
+**Backend** · Node.js · Express · Fastify  
+**Data** · PostgreSQL · Neon · Drizzle ORM · pgvector  
+**AI** · Gemini API · Embeddings · Semantic Search · RAG · AI Agents  
+**Engineering** · REST APIs · Authentication · Role-Based Access · Encryption · Testing · Git · CI/CD · Vercel
+
+Tools are selected to fit the system and its constraints — not the other way around.
+
+---
+
+<div align="center">
+
+### MR. DO. VERSAWORKS
+
+**Build · Automate · Innovate**
+
+*Put work aside. Let the system handle it.*
+
+[Website](https://devpulse-zeta-six.vercel.app) · [LinkedIn](https://linkedin.com/in/mrdoversaworks)
 
 </div>
