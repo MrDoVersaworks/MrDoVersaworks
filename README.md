@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/versaworks-mark.jpg" alt="MR. DO. VERSAWORKS monogram" width="112">
-
 <img src="assets/versaworks-portrait.jpg" alt="MR. DO. VERSAWORKS — Build • Automate • Innovate" width="100%">
 
 ### SOFTWARE · AUTOMATION · APPLIED AI
@@ -69,9 +67,11 @@ The public repositories below show different parts of the studio's engineering p
 
 ## Engineering activity
 
+The live cards below are generated from GitHub data by GitHub Readme Stats. Commit totals are intentionally hidden until their reporting period and coverage can be verified; the cards are not hand-entered figures. The contribution graph is generated from GitHub contribution activity.
+
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=MrDoVersaworks&show_icons=true&hide_border=true&rank_icon=github&bg_color=070A09&title_color=F4F7F6&text_color=9CA3AF&icon_color=10B981" height="165" alt="GitHub activity statistics">
+<img src="https://github-readme-stats.vercel.app/api?username=MrDoVersaworks&show_icons=true&hide=commits&hide_rank=true&hide_border=true&bg_color=070A09&title_color=F4F7F6&text_color=9CA3AF&icon_color=10B981" height="165" alt="GitHub activity statistics">
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrDoVersaworks&layout=compact&hide_border=true&langs_count=8&bg_color=070A09&title_color=F4F7F6&text_color=9CA3AF" height="165" alt="Most-used programming languages">
 
